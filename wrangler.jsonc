@@ -1,4 +1,6 @@
 {
+  "workers_dev": false,
+  "preview_urls": false,
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "pcnaid-chat-agent",
   "main": "src/server.ts",
